@@ -1,0 +1,6 @@
+@OnboardingDocsGenerator_HostAddress = http://localhost:5098
+
+GET {{OnboardingDocsGenerator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
